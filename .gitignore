@@ -1,0 +1,8 @@
+# Secrets and visitor data: never commit
+.env
+messages.jsonl
+
+# Python
+.venv/
+__pycache__/
+*.pyc
